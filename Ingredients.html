@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <link rel="stylesheet" href="./Css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./Css/all.min.css" />
+    <link rel="stylesheet" href="./Css/stayl.css" />
+  </head>
+  <body>
+    <div class="loding d-none" id="loding">
+      <span class="loader"></span>
+    </div>
+
+    <div id="sitNav" class="site-nav d-flex">
+      <div
+        class="nav-tab bg-black d-flex justify-content-between py-4 px-2 flex-column"
+      >
+        <div id="links" class="nav-links">
+          <ul>
+            <li id="search">Search</li>
+            <li id="categories">Categories</li>
+            <li id="area">Area</li>
+            <li id="ingredients">Ingredients</li>
+            <li id="contact">Contact Us</li>
+          </ul>
+        </div>
+        <div class="nav-footer">
+          <div class="foter-icon">
+            <i class="fa-brands fa-facebook pointer"></i>
+            <i class="fa-brands fa-twitter pointer"></i>
+            <i class="fa-solid fa-globe pointer"></i>
+          </div>
+          <div class="foter-text">
+            Copyright Â© 2019 All Rights. <br />
+            Reserved.
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="nav-header p-3 bg-light d-flex justify-content-between flex-column"
+      >
+        <div class="logo">
+          <img class="logo" src="./image/imgi_1_logo.png" alt="logo yummy" />
+        </div>
+
+        <i
+          id="open"
+          class="open-close fa-solid d-block fa-align-justify pointer"
+        ></i>
+        <i id="close" class="open-close fa-solid fa-xmark d-none pointer"></i>
+
+        <div>
+          <i class="fa-solid fa-globe d-block pointer py-1"></i>
+          <i class="fa-solid pointer fa-share-nodes d-block py-1"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="home container">
+      <div id="data" class="row py-5 g-4"></div>
+    </div>
+
+    <script src="./Js/main5.js"></script>
+  </body>
+</html>
